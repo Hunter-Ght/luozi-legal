@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>技术支持 Support — 落字 (Luozi)</title>
+  <title>Support — Inktone (音墨)</title>
   <style>
     :root { --bg:#fafafa; --card:#ffffff; --fg:#141416; --muted:#5c5f66; --accent:#2563eb; --border:#e6e8ec; }
     @media (prefers-color-scheme: dark) {
       :root { --bg:#0d0e11; --card:#16181d; --fg:#f3f4f6; --muted:#9ca3af; --accent:#60a5fa; --border:#262932; }
     }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","SF Pro Text",sans-serif; background:var(--bg); color:var(--fg); line-height:1.75; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--fg); line-height:1.75; }
     .wrap { max-width:760px; margin:0 auto; padding:40px 24px 72px; }
     nav { margin-bottom:24px; font-size:14px; }
     nav a { color:var(--accent); text-decoration:none; margin-right:16px; }
@@ -20,53 +20,58 @@
     details { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px 18px; margin-bottom:12px; }
     summary { font-weight:600; cursor:pointer; }
     details p { margin:10px 0 0; color:var(--muted); }
+    hr { border:none; border-top:1px solid var(--border); margin:36px 0; }
     footer { font-size:13px; color:var(--muted); margin-top:36px; border-top:1px solid var(--border); padding-top:18px; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <nav><a href="./index.html">← 首页</a><a href="./privacy.html">隐私政策</a><a href="./terms.html">使用条款</a></nav>
-    <h1>技术支持 · Support</h1>
-    <p class="lead">感谢使用「落字 (Luozi)」。如果你在使用过程中遇到任何问题或有改进建议，欢迎随时联系我们。</p>
+    <nav><a href="./index.html">← Home</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms</a></nav>
+    <h1>Support · 技术支持</h1>
+    <p class="lead">Need help with Inktone (音墨) or want to share feedback? Reach out anytime.</p>
 
     <div class="box">
-      <strong>联系开发者 / Contact Developer</strong><br>
-      电子邮箱 / Email：<a href="mailto:minglongguan3@gmail.com" style="color:var(--accent);">minglongguan3@gmail.com</a><br>
-      问题反馈 / Issue Tracker：<a href="https://github.com/Hunter-Ght/luozi-legal/issues" style="color:var(--accent);">GitHub Issues</a><br>
-      <span style="font-size:13px;color:var(--muted);">我们通常会在 1–2 个工作日内回复邮件。</span>
+      <strong>Contact Developer / 联系开发者</strong><br>
+      Email / 邮箱：<a href="mailto:minglongguan3@gmail.com" style="color:var(--accent);">minglongguan3@gmail.com</a><br>
+      Issue Tracker / 问题反馈：<a href="https://github.com/Hunter-Ght/luozi-legal/issues" style="color:var(--accent);">GitHub Issues</a><br>
+      <span style="font-size:13px;color:var(--muted);">We typically respond within 1–2 business days. 通常在 1–2 个工作日内回复。</span>
     </div>
 
-    <h2>常见问题 / FAQ</h2>
+    <h2>Frequently Asked Questions</h2>
 
     <details open>
-      <summary>1. 为什么落字不需要联网就能转写和区分说话人？</summary>
-      <p>落字已在安装包内完整内置了流式语音草稿模型（Zipformer 中英流式）、多语种精修模型（SenseVoice Small INT8）、语音活动检测（Silero VAD）以及声纹分离模型（3D-Speaker CAM++）。所有计算均在 iPhone 本地完成，飞机模式下同样可用。</p>
+      <summary>1. Does Inktone work completely offline?</summary>
+      <p>Yes. All speech recognition and speaker identification capabilities are built directly into the app—no internet connection, downloads, or accounts are required. It works reliably even in Airplane Mode.</p>
     </details>
 
     <details>
-      <summary>2. 如何重命名或修改说话人？</summary>
-      <p>打开逐字稿详情页，轻点任意一段上方的说话人标签（例如「说话人 1」）即可批量重命名该说话人在本次录音中的所有发言；长按任意句子，在菜单中选择「更改说话人」可单独调整该句归属。</p>
+      <summary>2. How do I rename or reassign speakers?</summary>
+      <p>Open any transcript and tap a speaker label (e.g., "Speaker 1") to rename that speaker across the entire recording. Long-press any individual sentence and choose "Change Speaker" to reassign it.</p>
     </details>
 
     <details>
-      <summary>3. 锁屏或切到后台录音会中断吗？</summary>
-      <p>不会。落字支持 iOS 后台音频录音、锁屏实况活动（Live Activity）控制与分段安全落盘。退到后台后会自动暂停前端流式草稿以节省电量，完整录音与定稿转写不受影响；即使遇到来电中断或异常退出，重新打开 App 也会自动恢复已录内容。</p>
+      <summary>3. Can Inktone keep recording when my screen is locked?</summary>
+      <p>Yes. Inktone supports background audio recording, Lock Screen &amp; Dynamic Island Live Activity controls, and segmented crash-safe storage so interrupted sessions recover automatically.</p>
     </details>
 
     <details>
-      <summary>4. 支持导出哪些格式？</summary>
-      <p>支持复制纯文本、导出 TXT、Markdown（含时间戳与说话人标签）、SRT 字幕文件以及原声 M4A 音频文件。</p>
+      <summary>4. What export formats are supported?</summary>
+      <p>You can copy full text or export TXT, Markdown (with timestamps and speaker labels), SRT subtitles, and the original audio file.</p>
     </details>
 
+    <hr>
+
+    <h2>中文常见问题</h2>
     <details>
-      <summary>5. 误删的录音怎么找回？</summary>
-      <p>请前往 App 右上角「设置 → 最近删除」，删除的录音会保留 30 天，期间可一键恢复。</p>
+      <summary>音墨如何保护隐私与恢复误删录音？</summary>
+      <p>音墨不联网、不上传云端，所有录音和逐字稿均保存在你的 iPhone 本地。误删的录音会在「设置 → 最近删除」中保留 30 天，期间可一键恢复。</p>
+    </details>
+    <details>
+      <summary>支持哪些语言和导出格式？</summary>
+      <p>支持中文、英文、粤语（可选繁/简显示）、日语与韩语自动识别与混讲；支持导出带时间戳和说话人标签的 TXT、Markdown、SRT 字幕与原声音频。</p>
     </details>
 
-    <h2>English Support Summary</h2>
-    <p style="color:var(--muted);">Luozi is a 100% offline iOS voice-to-text recorder supporting Chinese, English, Cantonese, Japanese, and Korean with on-device speaker diarization. For bug reports, TestFlight feedback, or support requests, email <a href="mailto:minglongguan3@gmail.com" style="color:var(--accent);">minglongguan3@gmail.com</a>.</p>
-
-    <footer>© 2026 Haotian Guan · 落字 (Luozi)</footer>
+    <footer>© 2026 Haotian Guan · Inktone (音墨)</footer>
   </div>
 </body>
 </html>
